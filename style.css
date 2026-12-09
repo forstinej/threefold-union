@@ -240,3 +240,16 @@ footer {
     padding: 60px 7%;
   }
 }
+
+/* Threefold Union email and footer links */
+.prayer-section a,
+footer a {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.prayer-section a:hover,
+footer a:hover {
+  color: #e5c58a;
+}
