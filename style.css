@@ -306,3 +306,15 @@ footer a:hover {
   margin-top: 15px;
   font-weight: bold;
 }
+.hero-content .button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .hero-content .button {
+    display: block;
+    width: fit-content;
+    margin: 12px 0;
+  }
+}
